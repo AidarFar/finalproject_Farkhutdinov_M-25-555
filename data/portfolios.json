@@ -1,0 +1,26 @@
+[
+  {
+    "user_id": 1,
+    "wallets": {
+      "BTC": {
+        "balance": 0.030000000000000002
+      }
+    }
+  },
+  {
+    "user_id": "00565097-9598-412c-a812-fab99e9dc980",
+    "wallets": {
+      "BTC": {
+        "balance": 3.0
+      }
+    }
+  },
+  {
+    "user_id": "37c19a9e-6fba-4a06-b462-261664af31ba",
+    "wallets": {
+      "BTC": {
+        "balance": 0.0
+      }
+    }
+  }
+]

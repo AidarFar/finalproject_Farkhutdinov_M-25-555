@@ -1,0 +1,60 @@
+import time
+import json
+from .models import Portfolio
+from .currencies import get_currency
+from .exceptions import InsufficientFundsError, CurrencyNotFoundError, ApiRequestError
+from ..decorators import log_action
+from ..infra.database import DatabaseManager
+
+db = DatabaseManager()
+
+@log_action("BUY")
+def buy(user_id, currency_code, amount, base="USD"):
+    if amount <= 0:
+        raise ValueError("'amount' должен быть > 0")
+    currency = get_currency(currency_code)
+    portfolio = db.get_portfolio(user_id)
+    wallet = portfolio.get_wallet(currency.code)
+    if not wallet:
+        wallet = portfolio.add_currency(currency.code)
+    wallet.deposit(amount)
+    db.save_portfolio(portfolio)
+    return wallet.balance
+
+@log_action("SELL")
+def sell(user_id, currency_code, amount, base="USD"):
+    currency = get_currency(currency_code)
+    portfolio = db.get_portfolio(user_id)
+    wallet = portfolio.get_wallet(currency.code)
+    if not wallet:
+        raise InsufficientFundsError(0, amount, currency.code)
+    wallet.withdraw(amount)
+    db.save_portfolio(portfolio)
+    return wallet.balance
+
+def get_rate(from_code, to_code):
+    from_currency = get_currency(from_code)
+    to_currency = get_currency(to_code)
+    TTL = 300  # можно заменить на SettingsLoader
+    try:
+        with open("data/rates.json", "r") as f:
+            rates = json.load(f)
+    except:
+        rates = {}
+
+    key = f"{from_currency.code}_{to_currency.code}"
+    rate_info = rates.get(key)
+    now = time.time()
+    if rate_info and now - rate_info.get("updated_at", 0) < TTL:
+        return rate_info["rate"], rate_info["updated_at"]
+
+    # заглушка вместо API
+    try:
+        rate = 1.0
+        updated_at = now
+        rates[key] = {"rate": rate, "updated_at": updated_at}
+        with open("data/rates.json", "w") as f:
+            json.dump(rates, f)
+        return rate, updated_at
+    except Exception as e:
+        raise ApiRequestError(str(e))

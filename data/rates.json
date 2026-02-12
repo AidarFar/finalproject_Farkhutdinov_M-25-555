@@ -1,0 +1,47 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 65571,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 1920.45,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 77.18,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "CoinGecko"
+    },
+    "EUR_USD": {
+      "rate": 0.8417,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "ExchangeRate-API"
+    },
+    "GBP_USD": {
+      "rate": 0.733,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "ExchangeRate-API"
+    },
+    "RUB_USD": {
+      "rate": 77.2045,
+      "updated_at": "2026-02-12T20:41:23Z",
+      "source": "ExchangeRate-API"
+    }
+  },
+  "last_refresh": "2026-02-12T20:41:23Z",
+  "BTC_USD": {
+    "rate": 1.0,
+    "updated_at": 1770927767.719088
+  },
+  "USD_BTC": {
+    "rate": 1.0,
+    "updated_at": 1770927832.1279943
+  },
+  "ETH_USD": {
+    "rate": 1.0,
+    "updated_at": 1770927847.4186208
+  }
+}

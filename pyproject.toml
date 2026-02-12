@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "finalproject-farkhutdinov-m-25-555"
+version = "0.1.0"
+description = ""
+authors = ["Aidar Farkhutdinov <aidarfar555@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+prettytable = "^3.17.0"
+
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.15.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

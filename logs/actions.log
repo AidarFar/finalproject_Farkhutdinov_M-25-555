@@ -1,0 +1,9 @@
+2026-02-12 19:32:03,964 INFO 2026-02-12T19:32:03.957590 BUY user_id='unknown' currency='' amount=0 base='USD' result=OK
+2026-02-12 19:32:13,748 INFO 2026-02-12T19:32:13.742540 BUY user_id='unknown' currency='' amount=0 base='USD' result=OK
+2026-02-12 19:33:01,761 INFO 2026-02-12T19:33:01.760383 SELL user_id='unknown' currency='' amount=0 base='USD' result=OK
+2026-02-12 19:33:05,668 INFO 2026-02-12T19:33:05.668095 SELL user_id='unknown' currency='' amount=0 base='USD' result=ERROR error_type=InsufficientFundsError error_message=Недостаточно средств: доступно 2.0 BTC, требуется 3.0 BTC
+2026-02-12 20:33:59,979 INFO 2026-02-12T20:33:59.976635 BUY user_id='unknown' currency='' amount=0 base='USD' result=OK
+2026-02-12 20:34:12,283 INFO 2026-02-12T20:34:12.283568 SELL user_id='unknown' currency='' amount=0 base='USD' result=ERROR error_type=InsufficientFundsError error_message=Недостаточно средств: доступно 3.0 BTC, требуется 5.0 BTC
+2026-02-12 20:41:54,909 INFO 2026-02-12T20:41:54.903916 BUY user_id='unknown' currency='' amount=0 base='USD' result=OK
+2026-02-12 20:42:05,557 INFO 2026-02-12T20:42:05.557130 SELL user_id='unknown' currency='' amount=0 base='USD' result=ERROR error_type=InsufficientFundsError error_message=Недостаточно средств: доступно 1.0 BTC, требуется 2.0 BTC
+2026-02-12 20:42:14,112 INFO 2026-02-12T20:42:14.110780 SELL user_id='unknown' currency='' amount=0 base='USD' result=OK
