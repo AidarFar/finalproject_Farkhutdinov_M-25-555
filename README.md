@@ -1,5 +1,3 @@
-Вот полностью оформленный README.md для вашего проекта с видео, структурой, описанием и инструкциями:
-
 # ValutaTrade — Платформа для торговли валютами
 
 [![asciicast](https://asciinema.org/a/croHGxTiPUU8I5u8.svg)](https://asciinema.org/a/croHGxTiPUU8I5u8)
